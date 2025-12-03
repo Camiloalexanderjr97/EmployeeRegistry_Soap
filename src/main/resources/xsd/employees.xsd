@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           xmlns:tns="http://example.com/empleado-ws"
+           targetNamespace="http://example.com/empleado-ws"
+           elementFormDefault="qualified">
+
+    <!-- Elementos de solicitud -->
+    <xs:element name="createEmployeeRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="nombres" type="xs:string"/>
+                <xs:element name="apellidos" type="xs:string"/>
+                <xs:element name="tipoDocumento" type="xs:string"/>
+                <xs:element name="numeroDocumento" type="xs:string"/>
+                <xs:element name="fechaNacimiento" type="xs:date"/>
+                <xs:element name="fechaVinculacionCompania" type="xs:date"/>
+                <xs:element name="cargo" type="xs:string"/>
+                <xs:element name="salario" type="xs:decimal"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getEmployeeRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="id" type="xs:long"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- Elementos de respuesta -->
+    <xs:element name="createEmployeeResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="id" type="xs:long"/>
+                <xs:element name="nombres" type="xs:string"/>
+                <xs:element name="apellidos" type="xs:string"/>
+                <xs:element name="tipoDocumento" type="xs:string"/>
+                <xs:element name="numeroDocumento" type="xs:string"/>
+                <xs:element name="fechaNacimiento" type="xs:date"/>
+                <xs:element name="fechaVinculacionCompania" type="xs:date"/>
+                <xs:element name="cargo" type="xs:string"/>
+                <xs:element name="salario" type="xs:decimal"/>
+                <xs:element name="mensaje" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getEmployeeResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="id" type="xs:long"/>
+                <xs:element name="nombres" type="xs:string"/>
+                <xs:element name="apellidos" type="xs:string"/>
+                <xs:element name="tipoDocumento" type="xs:string"/>
+                <xs:element name="numeroDocumento" type="xs:string"/>
+                <xs:element name="fechaNacimiento" type="xs:date"/>
+                <xs:element name="fechaVinculacionCompania" type="xs:date"/>
+                <xs:element name="cargo" type="xs:string"/>
+                <xs:element name="salario" type="xs:decimal"/>
+                <xs:element name="mensaje" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
